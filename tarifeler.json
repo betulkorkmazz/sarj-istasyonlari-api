@@ -1,0 +1,117 @@
+{
+  "ZES": {
+    "marka": "ZES",
+    "ac": 10.99,
+    "dc": 16.49
+  },
+  "TRUGO": {
+    "marka": "Trugo",
+    "ac": 9.95,
+    "dc": 14.98
+  },
+  "ESARJ": {
+    "marka": "Eşarj",
+    "ac": 9.9,
+    "dc": 14.9
+  },
+  "VOLTRUN": {
+    "marka": "Voltrun",
+    "ac": 9.9,
+    "dc": 12.9
+  },
+  "ASTOR": {
+    "marka": "Astor Şarj",
+    "ac": 8.99,
+    "dc": 10.9
+  },
+  "BEEFULL": {
+    "marka": "Beefull",
+    "ac": 9.9,
+    "dc": 13.99
+  },
+  "AKSA": {
+    "marka": "Aksa Şarj",
+    "ac": 10.9,
+    "dc": 13.99
+  },
+  "WAT": {
+    "marka": "WAT Mobilite",
+    "ac": 10.99,
+    "dc": 14.49
+  },
+  "OVOLT": {
+    "marka": "Ovolt",
+    "ac": 9.99,
+    "dc": 14.49
+  },
+  "POWER": {
+    "marka": "Power Şarj",
+    "ac": 11.19,
+    "dc": 13.99
+  },
+  "SARJON": {
+    "marka": "Şarjon",
+    "ac": 10.99,
+    "dc": 13.99
+  },
+  "5SARJ": {
+    "marka": "5 Şarj",
+    "ac": 8.99,
+    "dc": 15.9
+  },
+  "ENYAKIT": {
+    "marka": "En Yakıt",
+    "ac": 9.9,
+    "dc": 14.9
+  },
+  "TORA": {
+    "marka": "Tora Şarj",
+    "ac": 9.99,
+    "dc": 13.49
+  },
+  "ONCHARGE": {
+    "marka": "Oncharge",
+    "ac": 9.99,
+    "dc": 13.5
+  },
+  "DCHARGE": {
+    "marka": "D-Charge",
+    "ac": 9.99,
+    "dc": 13.99
+  },
+  "OTOPRIZ": {
+    "marka": "Otopriz",
+    "ac": 9.5,
+    "dc": 12.9
+  },
+  "OTOJET": {
+    "marka": "Otojet",
+    "ac": 9.9,
+    "dc": 13.49
+  },
+  "MIGGO": {
+    "marka": "Miggo",
+    "ac": 9.49,
+    "dc": 12.99
+  },
+  "SHELL": {
+    "marka": "Shell Recharge",
+    "ac": 10.49,
+    "dc": 14.99
+  },
+  "EFISH": {
+    "marka": "Efish",
+    "ac": 9.99,
+    "dc": 13.9
+  },
+  "TESLA": {
+    "marka": "Tesla Supercharger",
+    "ac": 9.5,
+    "dc": 11.5
+  },
+  "DIGER": {
+    "marka": "Diğer Operatör",
+    "ac": 9.86,
+    "dc": 13.52
+  }
+}
